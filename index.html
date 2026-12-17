@@ -1,1 +1,184 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quick Electric Service</title>
+<meta name="claude:search" content="Quick Electric Service is an online store for electrical goods such as bulbs, fans, wires, switches and batteries. Shoppers browse by category, search, add to cart and place orders. A password-protected admin panel manages products, stock and orders. Styled like Flipkart with a blue header and yellow accents.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f1f3f6;--surf:#fff;--ink:#212121;--mute:#6b7280;--line:#e5e7eb;--brand:#2874f0;--brand-ink:#fff;--acc:#ffe500;--acc-ink:#1a1a1a;--ok:#16a34a;--bad:#dc2626;--orange:#fb641b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1115;--surf:#1a1d24;--ink:#eceff4;--mute:#9aa3b2;--line:#2c313c;--brand:#3b82f6;--ok:#4ade80;--bad:#f87171;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1115;--surf:#1a1d24;--ink:#eceff4;--mute:#9aa3b2;--line:#2c313c;--brand:#3b82f6;--ok:#4ade80;--bad:#f87171;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button{font:inherit;cursor:pointer;border:0;border-radius:3px;padding:9px 16px;font-weight:600}
+input,select{font:inherit;color:var(--ink);background:var(--surf);border:1px solid var(--line);border-radius:3px;padding:9px 10px;width:100%}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--brand);color:#fff;display:flex;gap:12px;align-items:center;padding:10px 14px;flex-wrap:wrap}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--brand);z-index:10}
+.logo{font-weight:800;font-size:18px;font-style:italic;white-space:nowrap}
+.logo small{display:block;font-size:10px;font-weight:500;color:var(--acc)}
+.search{flex:1;min-width:180px}.search input{border:0}
+.hb{background:var(--surf);color:var(--brand)}
+.cartb{background:transparent;color:#fff;border:1px solid #fff6}
+.wrap{max-width:1200px;margin:0 auto;padding:12px}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px}
+.cats button{background:var(--surf);color:var(--ink);white-space:nowrap;border:1px solid var(--line)}
+.cats button.on{background:var(--brand);color:#fff}
+.hero{background:linear-gradient(100deg,var(--brand),#1a4fb3);color:#fff;border-radius:4px;padding:22px;margin-bottom:12px}
+.hero h1{margin:0 0 4px;font-size:24px}.hero p{margin:0;opacity:.9}.hero b{color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:4px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.pic{height:110px;display:grid;place-items:center;font-size:56px;background:var(--bg);border-radius:3px}
+.card h3{margin:6px 0 0;font-size:14px;font-weight:600}
+.rt{background:var(--ok);color:#fff;font-size:12px;padding:1px 6px;border-radius:3px;width:max-content;font-weight:700}
+.pr b{font-size:17px}.pr s{color:var(--mute);margin:0 6px;font-size:13px}.pr span{color:var(--ok);font-size:13px;font-weight:600}
+.add{background:var(--orange);color:#fff;margin-top:auto}
+.add:disabled{background:var(--line);color:var(--mute);cursor:not-allowed}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--surf);z-index:20;transform:translateX(100%);transition:transform .2s;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.drawer.open{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:14px;border-bottom:1px solid var(--line);font-weight:700}
+.db{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.df{padding:14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.q button{padding:2px 9px;background:var(--bg);color:var(--ink)}
+.ghost{background:var(--bg);color:var(--ink)}
+.pri{background:var(--brand);color:#fff}.dng{background:transparent;color:var(--bad)}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tabs button{background:var(--surf);color:var(--ink);border:1px solid var(--line)}.tabs button.on{background:var(--brand);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:12px}
+.stat{background:var(--surf);border:1px solid var(--line);border-radius:4px;padding:14px}.stat b{font-size:24px;display:block}.stat span{color:var(--mute);font-size:13px}
+.tw{overflow-x:auto;background:var(--surf);border:1px solid var(--line);border-radius:4px}
+table{border-collapse:collapse;width:100%;min-width:560px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:middle}th{color:var(--mute);font-weight:600;font-size:13px}
+.low{color:var(--bad);font-weight:700}
+.modal{position:fixed;inset:0;background:#0008;z-index:30;display:grid;place-items:center;padding:14px}
+.mb{background:var(--surf);border-radius:6px;padding:18px;width:min(440px,100%);max-height:90vh;overflow:auto;display:flex;flex-direction:column;gap:10px}
+label{font-size:13px;color:var(--mute);display:block;margin-bottom:3px}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:4px;z-index:40}
+.empty{text-align:center;color:var(--mute);padding:40px 10px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:20px}
+@media (prefers-reduced-motion:reduce){.drawer{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Quick Electric Service<small>Explore Plus ⚡ Fast delivery</small></div>
+  <div class="search"><input id="q" placeholder="Search for bulbs, fans, wires and more" aria-label="Search products"></div>
+  <button class="hb" id="modeBtn"></button>
+  <button class="cartb" id="cartBtn"></button>
+</header>
+<div class="wrap" id="main"></div>
+<footer>© Quick Electric Service. Demo store: data is saved in this browser only.</footer>
+<div class="drawer" id="drawer" aria-label="Cart"></div>
+<div id="modal"></div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=n=>'₹'+Number(n).toLocaleString('en-IN');
+const seed=[
+["LED Bulb 9W (Pack of 4)","Lighting",349,599,120,"💡",4.4],["Ceiling Fan 1200mm","Fans",1899,2999,35,"🌀",4.2],
+["Extension Board 4 Socket","Switches",449,799,80,"🔌",4.1],["MCB 32A Double Pole","Switches",389,550,60,"⚡",4.5],
+["Copper Wire 1.5mm (90m)","Wires",1750,2400,40,"🧵",4.6],["Modular Switch Set","Switches",299,450,150,"🎛️",4.3],
+["Inverter Battery 150Ah","Batteries",13499,17500,12,"🔋",4.3],["Table Fan 400mm","Fans",1299,1899,3,"🌬️",4.0],
+["Storage Geyser 15L","Appliances",5999,8990,18,"🚿",4.4],["Smart Wi-Fi Plug","Smart",699,1299,70,"📱",4.2],
+["LED Panel Light 18W","Lighting",499,899,90,"🔆",4.5],["Cordless Drill Machine","Tools",2499,3799,22,"🛠️",4.3]
+].map((p,i)=>({id:i+1,name:p[0],cat:p[1],price:p[2],mrp:p[3],stock:p[4],emoji:p[5],rating:p[6]}));
+let S={products:seed,orders:[],nid:1001,dark:null};
+try{const r=localStorage.getItem('qes-v1');if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+const save=()=>{try{localStorage.setItem('qes-v1',JSON.stringify(S))}catch(e){}};
+let cart={},view='shop',cat='All',q='',authed=false,tab='dash';
+function toast(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),1800)}
+function applyTheme(){const d=document.documentElement;if(S.dark===null)d.removeAttribute('data-theme');else d.setAttribute('data-theme',S.dark?'dark':'light')}
+function header(){const n=Object.values(cart).reduce((a,b)=>a+b,0);
+ $('#cartBtn').textContent='🛒 Cart ('+n+')';
+ $('#modeBtn').textContent=view==='shop'?'Admin panel':'Back to store'}
+const cats=()=>['All',...new Set(S.products.map(p=>p.cat))];
+function render(){header();view==='shop'?shop():authed?admin():login()}
+function shop(){
+ const list=S.products.filter(p=>(cat==='All'||p.cat===cat)&&p.name.toLowerCase().includes(q.toLowerCase()));
+ $('#main').innerHTML=`<div class="hero"><h1>Electricals delivered <b>fast</b></h1><p>Bulbs, fans, wiring and more. Free delivery on orders above ₹999.</p></div>
+ <div class="cats">${cats().map(c=>`<button class="${c===cat?'on':''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+ ${list.length?`<div class="grid">${list.map(p=>`<div class="card"><div class="pic">${p.emoji}</div><h3>${esc(p.name)}</h3><span class="rt">${p.rating} ★</span>
+ <div class="pr"><b>${inr(p.price)}</b><s>${inr(p.mrp)}</s><span>${Math.round(100-p.price/p.mrp*100)}% off</span></div>
+ ${p.stock>0&&p.stock<=5?`<small class="low">Only ${p.stock} left</small>`:''}
+ <button class="add" data-add="${p.id}" ${p.stock<1?'disabled':''}>${p.stock<1?'Out of stock':'Add to cart'}</button></div>`).join('')}</div>`:'<div class="empty">No products match your search. Try a different word or category.</div>'}`;
+}
+function cartView(){
+ const items=Object.entries(cart).map(([id,n])=>({p:S.products.find(x=>x.id==id),n})).filter(x=>x.p);
+ const tot=items.reduce((a,x)=>a+x.p.price*x.n,0);
+ $('#drawer').innerHTML=`<div class="dh">Your cart<button class="ghost" data-close>Close</button></div>
+ <div class="db">${items.length?items.map(({p,n})=>`<div class="row"><div>${p.emoji} ${esc(p.name)}<br><b>${inr(p.price*n)}</b></div>
+ <div class="q row"><button data-dec="${p.id}">−</button>${n}<button data-inc="${p.id}">+</button></div></div>`).join(''):'<div class="empty">Your cart is empty. Add something from the store.</div>'}</div>
+ ${items.length?`<div class="df"><div class="row"><span>Total</span><b>${inr(tot)}</b></div>
+ <input id="cn" placeholder="Full name"><input id="cp" placeholder="Phone number" inputmode="tel"><input id="ca" placeholder="Delivery address">
+ <button class="add" data-place>Place order</button></div>`:''}`;
+}
+function openCart(){cartView();$('#drawer').classList.add('open')}
+function placeOrder(){
+ const n=$('#cn').value.trim(),p=$('#cp').value.trim(),a=$('#ca').value.trim();
+ if(!n||!/^\d{10}$/.test(p)||!a)return toast('Enter name, 10-digit phone and address');
+ const items=Object.entries(cart).map(([id,c])=>{const pr=S.products.find(x=>x.id==id);return{id:pr.id,name:pr.name,qty:c,price:pr.price}});
+ for(const it of items){const pr=S.products.find(x=>x.id==it.id);if(pr.stock<it.qty)return toast(pr.name+': only '+pr.stock+' in stock')}
+ items.forEach(it=>S.products.find(x=>x.id==it.id).stock-=it.qty);
+ S.orders.unshift({id:S.nid++,name:n,phone:p,addr:a,items,total:items.reduce((s,i)=>s+i.price*i.qty,0),status:'Placed',date:new Date().toLocaleDateString('en-IN')});
+ save();toast('Order #'+(S.nid-1)+' placed');cart={};$('#drawer').classList.remove('open');render();
+}
+function login(){
+ $('#main').innerHTML=`<div class="card" style="max-width:340px;margin:30px auto;gap:10px"><h3 style="font-size:18px">Admin sign in</h3>
+ <div><label>Username</label><input id="au" value="admin"></div><div><label>Password</label><input id="ap" type="password" placeholder="admin123"></div>
+ <button class="pri" data-login>Sign in</button><small style="color:var(--mute)">Demo login: admin / admin123</small></div>`;
+}
+function admin(){
+ const rev=S.orders.reduce((a,o)=>a+(o.status==='Cancelled'?0:o.total),0),low=S.products.filter(p=>p.stock<=5).length;
+ let body='';
+ if(tab==='dash')body=`<div class="stats"><div class="stat"><b>${S.orders.length}</b><span>Orders</span></div><div class="stat"><b>${inr(rev)}</b><span>Revenue</span></div>
+ <div class="stat"><b>${S.products.length}</b><span>Products</span></div><div class="stat"><b class="${low?'low':''}">${low}</b><span>Low stock (5 or fewer)</span></div></div>
+ <div class="tw"><table><tr><th>Low stock item</th><th>Stock</th></tr>${S.products.filter(p=>p.stock<=5).map(p=>`<tr><td>${p.emoji} ${esc(p.name)}</td><td class="low">${p.stock}</td></tr>`).join('')||'<tr><td colspan="2">All products are well stocked.</td></tr>'}</table></div>`;
+ if(tab==='prod')body=`<div class="row" style="margin-bottom:10px"><b>${S.products.length} products</b><button class="pri" data-edit="0">Add product</button></div>
+ <div class="tw"><table><tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th></th></tr>${S.products.map(p=>`<tr><td>${p.emoji} ${esc(p.name)}</td><td>${esc(p.cat)}</td><td>${inr(p.price)}</td><td class="${p.stock<=5?'low':''}">${p.stock}</td>
+ <td><button class="ghost" data-edit="${p.id}">Edit</button> <button class="dng" data-del="${p.id}">Delete</button></td></tr>`).join('')}</table></div>`;
+ if(tab==='ord')body=`<div class="tw"><table><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th></tr>${S.orders.map(o=>`<tr><td>#${o.id}<br><small>${o.date}</small></td><td>${esc(o.name)}<br><small>${esc(o.phone)}</small></td>
+ <td>${o.items.map(i=>esc(i.name)+' ×'+i.qty).join('<br>')}</td><td>${inr(o.total)}</td>
+ <td><select data-st="${o.id}">${['Placed','Shipped','Delivered','Cancelled'].map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join('')||'<tr><td colspan="5">No orders yet. Orders placed in the store appear here.</td></tr>'}</table></div>`;
+ $('#main').innerHTML=`<div class="tabs">${[['dash','Dashboard'],['prod','Products'],['ord','Orders']].map(t=>`<button class="${tab===t[0]?'on':''}" data-tab="${t[0]}">${t[1]}</button>`).join('')}<button class="ghost" data-logout>Sign out</button></div>${body}`;
+}
+function editModal(id){
+ const p=S.products.find(x=>x.id==id)||{name:'',cat:'Lighting',price:'',mrp:'',stock:'',emoji:'📦',rating:4};
+ const f=(k,l,t='text')=>`<div><label>${l}</label><input id="f_${k}" type="${t}" value="${esc(p[k])}"></div>`;
+ $('#modal').innerHTML=`<div class="modal"><div class="mb"><b>${id?'Edit product':'Add product'}</b>${f('name','Name')}${f('cat','Category')}${f('price','Price (₹)','number')}${f('mrp','MRP (₹)','number')}${f('stock','Stock','number')}${f('emoji','Icon (emoji)')}
+ <div class="row"><button class="ghost" data-mclose>Cancel</button><button class="pri" data-save="${id}">Save product</button></div></div></div>`;
+}
+function saveProd(id){
+ const g=k=>$('#f_'+k).value.trim();
+ const d={name:g('name'),cat:g('cat')||'General',price:+g('price'),mrp:+g('mrp')||+g('price'),stock:+g('stock'),emoji:g('emoji')||'📦'};
+ if(!d.name||!(d.price>0)||!(d.stock>=0))return toast('Enter a name, price above 0 and stock');
+ if(+id)Object.assign(S.products.find(x=>x.id==id),d);else S.products.push({id:Date.now(),rating:4,...d});
+ save();$('#modal').innerHTML='';toast('Product saved');render();
+}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;const d=t.dataset;
+ if(t.id==='cartBtn')return openCart();
+ if(t.id==='modeBtn'){view=view==='shop'?'admin':'shop';return render()}
+ if('cat' in d){cat=d.cat;return render()}
+ if('add' in d){const p=S.products.find(x=>x.id==d.add);if((cart[p.id]||0)>=p.stock)return toast('No more stock available');cart[p.id]=(cart[p.id]||0)+1;header();return toast('Added to cart')}
+ if('inc' in d){const p=S.products.find(x=>x.id==d.inc);if(cart[p.id]<p.stock)cart[p.id]++;else toast('No more stock available');cartView();return header()}
+ if('dec' in d){if(--cart[d.dec]<1)delete cart[d.dec];cartView();return header()}
+ if('close' in d)return $('#drawer').classList.remove('open');
+ if('place' in d)return placeOrder();
+ if('login' in d){if($('#au').value==='admin'&&$('#ap').value==='admin123'){authed=true;return render()}return toast('Wrong username or password')}
+ if('logout' in d){authed=false;return render()}
+ if('tab' in d){tab=d.tab;return render()}
+ if('edit' in d)return editModal(d.edit);
+ if('mclose' in d)return $('#modal').innerHTML='';
+ if('save' in d)return saveProd(d.save);
+ if('del' in d){if(t.dataset.sure){S.products=S.products.filter(x=>x.id!=d.del);save();return render()}t.dataset.sure=1;t.textContent='Confirm delete'}
+});
+document.addEventListener('change',e=>{const s=e.target.dataset.st;if(!s)return;const o=S.orders.find(x=>x.id==s);o.status=e.target.value;save();toast('Order #'+s+' marked '+o.status)});
+$('#q').addEventListener('input',e=>{q=e.target.value;if(view!=='shop'){view='shop'}render()});
+applyTheme();render();
+</script>
+</body>
+</html>
